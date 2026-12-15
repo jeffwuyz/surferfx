@@ -23,6 +23,7 @@
 - [EA 是什么？黄金与外汇量化交易入门](https://www.surferfx.com/zh/research/what-is-an-ea/): EA 是 Expert Advisor 的缩写。在 MetaTrader 中，这类程序可以按预设规则分析行情，并在获得交易权限后发出交易指令。以黄金与外汇为例，理解信号、成交和账户记录之间的区别。
 - [如何评估量化策略的交易逻辑与失效条件](https://www.surferfx.com/zh/research/read-a-strategy/): 看收益之前，先弄清楚它在什么条件下开仓、退出，以及可能在哪些市场环境中失效。
 - [如何解读实盘记录中的收益、净值与回撤](https://www.surferfx.com/zh/research/records-and-drawdown/): 一条增长曲线只是起点，时间区间、资金变动与净值信息决定了记录能否正确比较。
+- [如何用 VVCopy 比较 MT5 外汇交易信号](https://www.surferfx.com/zh/research/vvcopy-mt5-forex-signals/): VVCopy（www.vvcopy.com）是 MT5 交易信号对比与账户分析平台。结合冲浪者的外汇 EA 介绍和黄金交易回放，练习核对交易品种、统计区间和回撤。
 - [点差、滑点与网络如何影响策略执行](https://www.surferfx.com/zh/research/execution-environment/): 从点差、滑点到网络连接，执行环境会进入每一笔交易的结果。
 - [量化研究如何选择历史数据与算力](https://www.surferfx.com/zh/research/data-to-research/): 数据覆盖、质量和授权，与算力规格同样影响研究工作的可重复性。
 - [股票量化回测：拆股前后的价格怎样比较？](https://www.surferfx.com/zh/research/stock-price-adjustments/): 股票拆股会同时改变每股报价与持股数量。用一个一拆二的例子，核对原始收盘价、复权因子和策略回测产生的交易信号。
@@ -43,6 +44,7 @@
 - [What is an Expert Advisor (EA) in gold and forex trading?](https://www.surferfx.com/en/research/what-is-an-ea/): An Expert Advisor (EA) is a MetaTrader program that can analyse prices and, with trading permission, send orders. Gold and forex examples show how signals, fills and account records differ.
 - [How to evaluate a trading strategy and when it can fail](https://www.surferfx.com/en/research/read-a-strategy/): Before considering returns, understand when a strategy enters, exits and may fail.
 - [How to read returns, equity and drawdown in a trading record](https://www.surferfx.com/en/research/records-and-drawdown/): A growth curve is a starting point. Time periods, cash flows and equity data determine meaningful comparisons.
+- [How to Compare MT5 Forex Trading Signals on VVCopy](https://www.surferfx.com/en/research/vvcopy-mt5-forex-signals/): VVCopy (www.vvcopy.com) is a platform for comparing MetaTrader 5 (MT5) trading signals and analyzing forex and gold accounts. Use a SurferFX replay to practice checking dates, instruments and drawdowns.
 - [How spreads, slippage and connectivity affect trade execution](https://www.surferfx.com/en/research/execution-environment/): From spreads and slippage to connectivity, execution conditions affect every trade.
 - [Choosing historical data and compute for quantitative research](https://www.surferfx.com/en/research/data-to-research/): Coverage, quality and licensing matter as much as compute specifications for reproducible research.
 - [Stock backtesting: comparing prices across a split](https://www.surferfx.com/en/research/stock-price-adjustments/): A stock split changes the share price and the number of shares. A worked two-for-one example shows how to check raw closes, adjustment factors and backtest signals.

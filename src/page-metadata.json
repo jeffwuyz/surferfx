@@ -42,7 +42,7 @@
       "lastModified": "2026-11-11T23:26:29+08:00"
     },
     "/zh/research/": {
-      "lastModified": "2026-11-11T23:26:29+08:00"
+      "lastModified": "2026-12-15"
     },
     "/zh/research/goldarmor-cpi-rate-expectations/": {
       "lastModified": "2026-11-11T00:00:00+08:00",
@@ -84,6 +84,10 @@
       "lastModified": "2026-11-11T23:30:52+08:00",
       "description": "评估量化策略时，先弄清它在什么条件下开仓与退出，再看它在哪些市场结构中容易失效，最后才比较收益、回撤与执行成本，本文给出一套阅读顺序。",
       "published": "2026-10-29T00:00:00+08:00"
+    },
+    "/zh/research/vvcopy-mt5-forex-signals/": {
+      "lastModified": "2026-12-15",
+      "published": "2026-12-15"
     },
     "/zh/research/records-and-drawdown/": {
       "lastModified": "2026-12-15",
@@ -174,7 +178,7 @@
       "title": "GoldArmor trading records and drawdowns | Surfer Quant"
     },
     "/en/research/": {
-      "lastModified": "2026-11-11T23:30:52+08:00",
+      "lastModified": "2026-12-15",
       "title": "Research insights: gold market and quant guides"
     },
     "/en/research/what-is-an-ea/": {
@@ -188,6 +192,10 @@
       "title": "How to evaluate a trading strategy | Surfer Quant",
       "description": "Before you look at returns, check how a strategy enters and exits, and which market conditions make it fail. A practical checklist for reading a strategy.",
       "published": "2026-10-29T00:00:00+08:00"
+    },
+    "/en/research/vvcopy-mt5-forex-signals/": {
+      "lastModified": "2026-12-15",
+      "published": "2026-12-15"
     },
     "/en/research/records-and-drawdown/": {
       "lastModified": "2026-12-15",

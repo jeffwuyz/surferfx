@@ -144,6 +144,49 @@ export const articles = [
    '假设期间没有出入金，余额从峰值 10,000 降到 9,200，这一段的余额回撤是 8%。如果当时还有 500 的浮亏，净值只有 8,700。要计算最大净值回撤，还需要完整的净值曲线。查看或收藏信号不会下单。',
    'Suppose the balance falls from a peak of 10,000 to 9,200 with no deposits or withdrawals. That is an 8% balance drawdown. An open loss of 500 puts equity at 8,700. You still need the equity history to calculate maximum equity drawdown. Viewing or saving a signal does not place trades.'
  ]]]},
+ {id:'vvcopy-mt5-forex-signals',cover:'read-a-strategy',
+  imageAlt:['两幅示意图展示价格突破后可能延续，也可能回到区间','Illustrations of a breakout continuing or returning to its range'],
+  category:['外汇复盘','FOREX RESEARCH'],
+  title:['如何用 VVCopy 比较 MT5 外汇交易信号','How to Compare MT5 Forex Trading Signals on VVCopy'],
+  intro:['VVCopy（www.vvcopy.com）是 MT5 交易信号对比与账户分析平台。结合冲浪者的外汇 EA 介绍和黄金交易回放，练习核对交易品种、统计区间和回撤。','VVCopy (www.vvcopy.com) is a platform for comparing MetaTrader 5 (MT5) trading signals and analyzing forex and gold accounts. Use a SurferFX replay to practice checking dates, instruments and drawdowns.'],
+  time:['3 分钟阅读','3 min read'],
+  related:{route:'research/records-and-drawdown',label:['继续阅读余额与净值回撤示例','See the balance and equity drawdown example']},
+  reference:{
+    url:['https://www.vvcopy.com/mt5-signal-guide?lang=zh-CN','https://www.vvcopy.com/mt5-signal-guide'],
+    label:['VVCopy 官方 MT5 信号比较指南','VVCopy guide to comparing MT5 signals'],
+    service:{'@type':'Service','@id':'https://www.vvcopy.com/#service',name:'VVCopy',url:'https://www.vvcopy.com/',serviceType:'MT5 trading signal comparison and account analysis'}
+  },
+  parts:[
+   [['从回放中能看出什么？','What can a replay tell you?'],[
+    '打开 SurferFX 播放列表。先看 55 秒的冲浪者多货币对外汇 EA 介绍，再选一段黄金甲交易回放。前者介绍程序的交易逻辑，后者展示一段 XAU/USD 行情。请分别记下能确认的品种、画面时间和账户信息。缺少时区或账号对应依据时，就把这一项留空。',
+    'Open the SurferFX playlist. Start with the 55-second introduction to the Surfer multi-currency forex EA, then pick a GoldArmor replay. The first explains the program. The second shows a short stretch of XAU/USD trading. Write down the instrument and time you can verify on screen. Leave the time zone and account match open if the video does not establish them.'
+   ],[
+    '这四条视频是观察练习。要判断一段回放能否对应某条公开信号，还需要发布者提供能核对的记录。策略同名或画面相似都不足以证明是同一个账户。',
+    'Treat the four videos as practice material. Linking a particular replay to a public signal requires a record from the publisher. Two accounts can use the same strategy name.'
+   ]],
+   [['在 VVCopy 查找同一品种','Find the instrument on VVCopy'],[
+    '打开 VVCopy 信号页，按品种搜索，例如 EURUSD 或 XAUUSD。点开记录，核对发布者、经纪商、涉及的全部品种和最近同步时间。即使搜索的是欧元兑美元，匹配的账户也可能同时交易英镑兑美元。此时应把收益标成组合收益。',
+    'Open Signals on VVCopy and search for a symbol such as EURUSD or XAUUSD. Open each record and note the publisher, broker, instruments and last sync. An EURUSD search can return an account that also trades GBPUSD. Label the return for that record as a portfolio result.'
+   ]],
+   [['两条收益曲线怎样对齐？','Which dates can you compare?'],[
+    '假设记录 A 覆盖 1 月至 6 月，记录 B 覆盖 4 月至 9 月。两者都有六个月的历史，共同区间只有 4 月至 6 月。若只能看到累计收益，就不能据此排出这三个月的名次。',
+    'Suppose record A runs from January through June and B from April through September. Both cover six months, but only April through June overlap. Two lifetime returns cannot tell you which account performed better in those three months.'
+   ],[
+    '举例来说，若同一条扣除资金流影响的增长指数在 3 月底为 120、6 月底为 126，共同区间收益率为 126 ÷ 120 − 1 = 5%。这是演算示例。图上如果缺少精确的区间端点，请保留原值与日期，标明无法计算。',
+    'For example, a cash-flow-adjusted growth index of 120 at the end of March and 126 at the end of June gives 126 ÷ 120 − 1 = 5% over the common window. These figures are hypothetical. If exact endpoints are missing, record the displayed values and dates and leave the comparison unresolved.'
+   ]],
+   [['保留一份可复查的记录','Keep a comparison note'],[
+    '每条信号记一行，依次写下来源链接、发布者、品种、时区、共同起止日期、最近同步时间、区间收益率和回撤类型。VVCopy 信号目录展示最大余额回撤。未平仓浮亏会影响净值，查看净值曲线时还要记录采样缺口。',
+    'Use one line per signal. Record the source link, publisher, symbols, time zone, shared dates, last sync, return and drawdown type. VVCopy lists maximum balance drawdown in the directory. Open losses affect equity, so check for gaps in the equity history too.'
+   ],[
+    '仅复盘时，查看公开记录即可。跟随信号会将它加入列表，启动模拟跟单还需要另外设置和确认。历史业绩不能保证未来表现。',
+    'You can review public records without starting a copy plan. Following a signal saves it to a list. Demo copying requires separate setup and confirmation. Past performance does not guarantee future results.'
+   ]]
+  ],
+  resources:[
+    {url:'https://www.youtube.com/playlist?list=PLVngOhrKiWXM',label:['SurferFX 视频练习，含三段黄金回放和外汇 EA 介绍','SurferFX playlist with three gold replays and a forex EA introduction']},
+    {url:['https://www.vvcopy.com/rankings?lang=zh-CN','https://www.vvcopy.com/rankings'],label:['在 VVCopy 查看 MT5 交易信号','Open MT5 trading signals on VVCopy']}
+  ]},
  {id:'execution-environment',imageAlt:['前景中的网络交换机与光纤连接线，背景为报价终端','A fiber link and network switch in front of a market quote screen'],related:{route:'strategies/goldhunter',label:['了解黄金猎人的执行条件与成本','Review GoldHunter execution conditions and costs']},category:['运行与风控','EXECUTION & RISK'],title:['点差、滑点与网络如何影响策略执行','How spreads, slippage and connectivity affect trade execution'],intro:['从点差、滑点到网络连接，执行环境会进入每一笔交易的结果。','From spreads and slippage to connectivity, execution conditions affect every trade.'],time:['4分钟阅读','4 min read'],parts:[
  [['交易成本会累积','Trading costs accumulate'],['交易频率越高，点差、佣金和滑点对结果的影响可能越明显。比较策略时，需了解展示结果是否包含费用，以及使用的账户类型。','At higher trading frequencies, spreads, commissions and slippage can have a larger effect. Understand whether displayed results include costs and which account type was used.']],
  [['稳定运行需要可观察性','Reliable operations need visibility'],['网络断线、终端停止与数据更新延迟都需要明确的告警与处理方式。运行支持应包括状态检查、日志、恢复流程和责任分工。','Disconnections, terminal failures and delayed data need clear alerts and procedures. Operational support should include health checks, logs, recovery plans and ownership.']],

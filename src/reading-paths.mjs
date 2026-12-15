@@ -1,5 +1,7 @@
 // Each pair connects two pages that answer successive reader questions.
 export const readingPaths = [
+  ['research/records-and-drawdown', 'research/vvcopy-mt5-forex-signals'],
+  ['services/signals', 'research/vvcopy-mt5-forex-signals'],
   ['about', 'faq'],
   ['strategies', 'research/read-a-strategy'],
   ['strategies', 'research/what-is-an-ea'],
