@@ -32,7 +32,7 @@
       "lastModified": "2026-11-11T23:26:29+08:00"
     },
     "/zh/services/signals/": {
-      "lastModified": "2026-11-11T23:30:52+08:00",
+      "lastModified": "2026-12-15",
       "description": "FD-Signal 围绕交易信号的研究、评估与专业展示，连接信号供应方、专业交易者与机构客户，并说明评估信号时要关注的样本区间与交易成本。"
     },
     "/zh/services/infrastructure/": {
@@ -86,7 +86,8 @@
       "published": "2026-10-29T00:00:00+08:00"
     },
     "/zh/research/records-and-drawdown/": {
-      "lastModified": "2026-11-11T23:27:17+08:00",
+      "lastModified": "2026-12-15",
+      "modified": "2026-12-15",
       "published": "2026-10-29T00:00:00+08:00"
     },
     "/zh/research/execution-environment/": {
@@ -161,7 +162,7 @@
       "description": "Explore equities, futures, gold, forex and digital assets with VIS Markets. When comparing prices, check trading hours, quote units, splits and rolls."
     },
     "/en/services/signals/": {
-      "lastModified": "2026-11-11T23:30:52+08:00",
+      "lastModified": "2026-12-15",
       "title": "FD-Signal: trading signal research | Surfer Quant"
     },
     "/en/services/infrastructure/": {
@@ -189,7 +190,8 @@
       "published": "2026-10-29T00:00:00+08:00"
     },
     "/en/research/records-and-drawdown/": {
-      "lastModified": "2026-11-11T23:30:52+08:00",
+      "lastModified": "2026-12-15",
+      "modified": "2026-12-15",
       "title": "Reading returns, equity and drawdown | Surfer Quant",
       "description": "A rising curve is only the start. Date range, deposits and withdrawals, and equity data decide whether two trading records can really be compared.",
       "published": "2026-10-29T00:00:00+08:00"
